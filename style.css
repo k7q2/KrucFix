@@ -17,3 +17,5 @@ summary:hover{color:#bbb}
 @media(max-width:600px){.player span{font-size:13px}.team{padding:28px 0 40px}.bar{margin-bottom:25px}}
 .vacancies{font-size:clamp(20px,3vw,36px);max-width:32ch;line-height:1.25;letter-spacing:-.03em}.contact{display:inline-block;margin-top:28px;border-bottom:1px solid;padding-bottom:5px}
 .crest{display:grid;place-items:center;width:36px;height:52px;overflow:hidden;mix-blend-mode:screen;position:relative}.crest img{position:absolute;width:88px;left:-27px;top:-17px}
+
+.social{margin:0 5%;padding:26px 0;border-top:1px solid #303030;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;line-height:1.5}.social a{text-decoration:underline;text-underline-offset:5px;overflow-wrap:anywhere}.social a:hover{color:#bbb}
